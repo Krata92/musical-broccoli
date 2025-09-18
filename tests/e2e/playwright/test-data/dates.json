@@ -1,0 +1,23 @@
+{
+    "HH:MM:SS": "2016-01-01 02:03:22",
+    "h:i A": "2016-01-01 10:51 AM",
+    "h:i a": "2016-01-01 10:51 am",
+    "h:i:s A": "2016-01-01 10:51:04 AM",
+    "h:i:s a": "2016-01-01 10:51:04 am",
+    "H:i": "2016-01-01 10:51",
+    "H:i:s": "2016-01-01 10:51:04",
+    "Y-m-d": "2016-01-01",
+    "Y-m": "2016-01",
+    "invalid_empty": "",
+    "invalid_null": null,
+    "invalid_nonsense": "this is not a date",
+    "invalid_format": "01/32/2016 25:70:99",
+    "invalid_month": "2016-13-01 12:00:00",
+    "invalid_day": "2016-02-30 12:00:00",
+    "invalid_hour": "2016-01-01 25:00:00",
+    "invalid_minute": "2016-01-01 12:70:00",
+    "invalid_second": "2016-01-01 12:00:70",
+    "invalid_mixed": "abc-def-ghi jk:lm:no",
+    "invalid_symbols": "2016@01#01 12$00%00",
+    "invalid_spaces": "2016 - 01 - 01   12 : 00 : 00"
+}
