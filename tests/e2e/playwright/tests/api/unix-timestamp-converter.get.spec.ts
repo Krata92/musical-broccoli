@@ -1,10 +1,10 @@
 import { test, expect } from '@playwright/test';
-import { createRandomDateTime } from '../test-data/datafactory/date';
-import { getUnixTimestampConverter } from '../http/api/unix-timestamp-converter';
+import { createRandomDateTime } from '../../test-data/datafactory/date';
+import { getUnixTimestampConverter } from '../../http/api/unix-timestamp-converter';
 // @ts-ignore
-import dates from '../test-data/dates.json';
+import dates from '../../test-data/dates.json';
 // @ts-ignore
-import timestamps from '../test-data/timestamps.json';
+import timestamps from '../../test-data/timestamps.json';
 
 test.beforeEach(async ({ page }) => {
     await page.waitForTimeout(5000);

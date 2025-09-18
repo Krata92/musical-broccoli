@@ -22,12 +22,17 @@ export default defineConfig({
     use: {
         baseURL: process.env.URL,
         ignoreHTTPSErrors: true,
-        trace: 'on'
+        trace: 'on',
+        screenshot: 'on'
     },
     projects: [
         {
-            name: 'API',
-            testMatch: '**/*.spec.ts'
+            name: 'api',
+            testMatch: '**/api/*.spec.ts'
+        },
+        {
+            name: 'ui',
+            testMatch: '**/ui/*.spec.ts'
         }
     ]
 });
