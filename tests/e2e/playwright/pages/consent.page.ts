@@ -1,4 +1,4 @@
-import { Locator, Page } from '@playwright/test';
+import { expect, Locator, Page } from '@playwright/test';
 
 export class ConsentPage {
     readonly page: Page;
@@ -13,10 +13,10 @@ export class ConsentPage {
         this.consentDialog = page.getByRole('dialog', {
             name: /Algorithms, Blockchain and Cloud asks for your consent to use your personal data to:/
         });
-        this.consentButton = page.getByRole('button', { name: 'Consent' });
-        this.doNotConsentButton = page.getByRole('button', { name: 'Do not consent' });
-        this.manageOptionsButton = page.getByRole('button', { name: 'Manage options' });
-        this.learnMoreButton = page.getByRole('button', { name: 'Learn more' });
+        this.consentButton = page.getByRole('button', { name: 'Consent', exact: true });
+        this.doNotConsentButton = page.getByRole('button', { name: 'Do not consent', exact: true });
+        this.manageOptionsButton = page.getByRole('button', { name: 'Manage options', exact: true });
+        this.learnMoreButton = page.getByRole('button', { name: 'Learn more', exact: true });
     }
 
     async handleConsent(action: 'consent' | 'doNotConsent' | 'manageOptions' = 'consent') {
@@ -33,6 +33,10 @@ export class ConsentPage {
                     break;
             }
         }
+    }
+
+    async verifyConsentDialogIsVisible() {
+        await expect(this.consentDialog).toBeVisible();
     }
 
     async openFAQSection() {

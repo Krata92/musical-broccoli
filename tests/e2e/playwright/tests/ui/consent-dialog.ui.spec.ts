@@ -11,6 +11,7 @@ test.describe('Verify consent dialog', () => {
         const consentPage = new ConsentPage(page);
 
         await test.step('Consent dialog screenshot', async () => {
+            await consentPage.verifyConsentDialogIsVisible();
             await expect(consentPage.consentDialog).toHaveScreenshot();
         });
 
