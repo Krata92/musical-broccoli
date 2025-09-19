@@ -16,11 +16,17 @@ pw-run-ui:
 	docker run -it --rm --ipc=host --net=host \
 		-v "$$(pwd):/app" playwright-tests npx playwright test --project=ui
 
+pw-update-snapshots:
+	@echo "Updating snapshots in docker"
+	docker build -t playwright-tests .
+	docker run -it --rm --ipc=host --net=host \
+		-v "$$(pwd):/app" playwright-tests npx playwright test --project=ui --update-snapshots
+
 pw-run-flakiness:
 	@echo "Running flakiness test in docker"
 	docker build -t playwright-tests .
 	docker run -it --rm --ipc=host --net=host \
-		-v "$$(pwd):/app" playwright-tests npx playwright test --project=API --repeat-each=10
+		-v "$$(pwd):/app" playwright-tests npx playwright test --project=API --project=ui --repeat-each=10
 
 pw-open:
 	@echo "Opening tests in docker"
