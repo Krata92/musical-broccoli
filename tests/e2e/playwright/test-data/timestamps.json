@@ -1,0 +1,14 @@
+{
+    "Integer": 1451613802,
+    "Float": "1451613802.000000",
+    "negative": -1451613802,
+    "zero": 0,
+    "future": 9999999999999,
+    "invalid_string": "not a timestamp",
+    "invalid_float_string": "123.abc",
+    "invalid_symbols": "123@456#789",
+    "invalid_decimal": "123.456.789",
+    "invalid_mixed": "123abc456",
+    "invalid_spaces": "145 161 3802",
+    "invalid_boolean": true
+}
